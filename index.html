@@ -1,25 +1,175 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-     <link href="src/output.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tindahan ni Aling Nena</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <main class="rounded-lg">
-     <section class="bg-gray-500/50 p-6 text-white h-screen">
-        <div class="bg-gray-500 font-serif uppercase text-2xl font-bold text-center rounded-lg">
-            Cart system
+<body class="bg-gradient-to-b from-yellow-100 via-orange-50 to-yellow-100 font-sans min-h-screen">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-yellow-300 via-orange-200 to-yellow-300 shadow-lg p-5 flex items-center justify-between rounded-b-2xl border-b-4 border-yellow-400">
+    <div class="flex items-center space-x-3">
+      <img src="https://cdn-icons-png.flaticon.com/512/3081/3081559.png" alt="Store Logo" class="w-12 h-12 rounded-full shadow-md border-2 border-yellow-400">
+      <h1 class="text-3xl font-bold text-gray-800 uppercase font-serif tracking-wide drop-shadow-md">
+        Tindahan ni Aling Nena
+      </h1>
+    </div>
+    <div class="text-right">
+      <p class="text-sm text-gray-700 italic">Your friendly neighborhood store</p>
+      <p class="text-lg font-semibold text-red-600">🛒 Cart System</p>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <main class="max-w-6xl mx-auto mt-8 grid md:grid-cols-3 gap-6 px-4">
+
+    <!-- Product Section -->
+    <section class="md:col-span-2 bg-white/90 backdrop-blur-sm p-6 rounded-2xl shadow-xl border border-yellow-200">
+      <h2 class="text-2xl font-bold text-center font-serif text-gray-800 mb-6">
+        <span class="inline-block px-6 py-2 bg-gradient-to-r from-yellow-200 via-orange-100 to-yellow-200 rounded-full shadow-md border border-yellow-300">
+          🏪 PRODUCTS 🛒
+        </span>
+      </h2>
+
+      <!-- Scrollable Product Grid -->
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-5 max-h-[500px] overflow-y-auto pr-2">
+        
+        <!-- Product Cards -->
+        <div class="border rounded-xl p-3 text-center bg-gradient-to-b from-yellow-50 to-orange-50 shadow hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 cursor-pointer" onclick="addToCart('Nova', 20)">
+          <img src="img/Nova.webp" alt="Nova" class="rounded-lg h-28 w-full object-cover mb-2 hover:scale-105 transition-transform duration-300">
+          <p class="font-medium text-gray-800">Nova</p>
+          <p class="text-red-600 font-bold">₱20.00</p>
         </div>
+
+        <div class="border rounded-xl p-3 text-center bg-gradient-to-b from-yellow-50 to-orange-50 shadow hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 cursor-pointer" onclick="addToCart('Piattoz', 20)">
+          <img src="img/Piattoz.jpg" alt="Piattoz" class="rounded-lg h-28 w-full object-cover mb-2 hover:scale-105 transition-transform duration-300">
+          <p class="font-medium text-gray-800">Piattoz</p>
+          <p class="text-red-600 font-bold">₱20.00</p>
+        </div>
+
+        <div class="border rounded-xl p-3 text-center bg-gradient-to-b from-yellow-50 to-orange-50 shadow hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 cursor-pointer" onclick="addToCart('Clover', 20)">
+          <img src="img/clover.webp" alt="Clover" class="rounded-lg h-28 w-full object-cover mb-2 hover:scale-105 transition-transform duration-300">
+          <p class="font-medium text-gray-800">Clover</p>
+          <p class="text-red-600 font-bold">₱20.00</p>
+        </div>
+
+        <div class="border rounded-xl p-3 text-center bg-gradient-to-b from-yellow-50 to-orange-50 shadow hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 cursor-pointer" onclick="addToCart('Coke', 22)">
+          <img src="img/coke.webp" alt="Coke" class="rounded-lg h-28 w-full object-cover mb-2 hover:scale-105 transition-transform duration-300">
+          <p class="font-medium text-gray-800">Coke</p>
+          <p class="text-red-600 font-bold">₱22.00</p>
+        </div>
+
+        <div class="border rounded-xl p-3 text-center bg-gradient-to-b from-yellow-50 to-orange-50 shadow hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 cursor-pointer" onclick="addToCart('Royal', 22)">
+          <img src="img/royal.webp" alt="Royal" class="rounded-lg h-28 w-full object-cover mb-2 hover:scale-105 transition-transform duration-300">
+          <p class="font-medium text-gray-800">Royal</p>
+          <p class="text-red-600 font-bold">₱22.00</p>
+        </div>
+
+        <div class="border rounded-xl p-3 text-center bg-gradient-to-b from-yellow-50 to-orange-50 shadow hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 cursor-pointer" onclick="addToCart('Sprite', 22)">
+          <img src="img/sprite.jpg" alt="Sprite" class="rounded-lg h-28 w-full object-cover mb-2 hover:scale-105 transition-transform duration-300">
+          <p class="font-medium text-gray-800">Sprite</p>
+          <p class="text-red-600 font-bold">₱22.00</p>
+        </div>
+
+        <div class="border rounded-xl p-3 text-center bg-gradient-to-b from-yellow-50 to-orange-50 shadow hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 cursor-pointer" onclick="addToCart('Canton Original', 18)">
+          <img src="img/canton.jpg" alt="Canton Original" class="rounded-lg h-28 w-full object-cover mb-2 hover:scale-105 transition-transform duration-300">
+          <p class="font-medium text-gray-800">Canton Original</p>
+          <p class="text-red-600 font-bold">₱18.00</p>
+        </div>
+
+        <div class="border rounded-xl p-3 text-center bg-gradient-to-b from-yellow-50 to-orange-50 shadow hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 cursor-pointer" onclick="addToCart('Canton Spicy', 20)">
+          <img src="img/canton p.webp" alt="Canton Spicy" class="rounded-lg h-28 w-full object-cover mb-2 hover:scale-105 transition-transform duration-300">
+          <p class="font-medium text-gray-800">Canton Spicy</p>
+          <p class="text-red-600 font-bold">₱20.00</p>
+        </div>
+
+        <div class="border rounded-xl p-3 text-center bg-gradient-to-b from-yellow-50 to-orange-50 shadow hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 cursor-pointer" onclick="addToCart('Canton Orange', 20)">
+          <img src="img/canton g.jpg" alt="Canton Orange" class="rounded-lg h-28 w-full object-cover mb-2 hover:scale-105 transition-transform duration-300">
+          <p class="font-medium text-gray-800">Canton Orange</p>
+          <p class="text-red-600 font-bold">₱20.00</p>
+        </div>
+
+      </div>
     </section>
 
-    <div class="pt-6"> 
-        
-    </div>
+    <!-- Cart Section -->
+    <aside class="bg-white/90 backdrop-blur-sm p-6 rounded-2xl shadow-xl border border-yellow-200">
+      <h2 class="text-xl font-semibold mb-4 text-center font-serif text-gray-700">🛍️ Current Items</h2>
+      <ul id="cartItems" class="space-y-2 mb-4 text-gray-700"></ul>
+      <div class="flex justify-between items-center border-t pt-2">
+        <p class="font-semibold">Total:</p>
+        <p id="totalPrice" class="font-bold text-red-600">₱0.00</p>
+      </div>
+      <div class="mt-4 flex gap-2">
+        <button onclick="clearCart()" class="w-1/2 bg-yellow-400 text-white py-2 rounded-lg hover:bg-yellow-500 transition">Clear All</button>
+        <button class="w-1/2 bg-orange-500 text-white py-2 rounded-lg hover:bg-orange-600 transition">Place Order</button>
+      </div>
+    </aside>
+  </main>
 
-    </main>
+  <!-- Script -->
+  <script>
+    const cart = [];
+    const cartItems = document.getElementById("cartItems");
+    const totalPrice = document.getElementById("totalPrice");
 
+    function addToCart(name, price) {
+      const existingItem = cart.find(item => item.name === name);
+      if (existingItem) {
+        existingItem.quantity++;
+      } else {
+        cart.push({ name, price, quantity: 1 });
+      }
+      updateCart();
+    }
+
+    function updateCart() {
+      cartItems.innerHTML = "";
+      let total = 0;
+      cart.forEach((item, index) => {
+        const itemTotal = item.price * item.quantity;
+        const li = document.createElement("li");
+        li.className = "flex justify-between items-center bg-gradient-to-r from-yellow-50 to-orange-50 p-2 rounded-lg shadow";
+        li.innerHTML = `
+          <span>${item.name} ×${item.quantity} - 
+          <span class="font-semibold text-gray-800">₱${itemTotal.toFixed(2)}</span></span>
+          <div class="flex gap-1">
+            <button onclick="increaseQty(${index})" class="bg-green-500 text-white px-2 py-1 rounded text-sm hover:bg-green-600">+</button>
+            <button onclick="decreaseQty(${index})" class="bg-yellow-500 text-white px-2 py-1 rounded text-sm hover:bg-yellow-600">-</button>
+            <button onclick="removeItem(${index})" class="bg-red-500 text-white px-2 py-1 rounded text-sm hover:bg-red-600">x</button>
+          </div>`;
+        cartItems.appendChild(li);
+        total += itemTotal;
+      });
+      totalPrice.textContent = `₱${total.toFixed(2)}`;
+    }
+
+    function increaseQty(index) {
+      cart[index].quantity++;
+      updateCart();
+    }
+
+    function decreaseQty(index) {
+      if (cart[index].quantity > 1) {
+        cart[index].quantity--;
+      } else {
+        cart.splice(index, 1);
+      }
+      updateCart();
+    }
+
+    function removeItem(index) {
+      cart.splice(index, 1);
+      updateCart();
+    }
+
+    function clearCart() {
+      cart.length = 0;
+      updateCart();
+    }
+  </script>
 
 </body>
 </html>
